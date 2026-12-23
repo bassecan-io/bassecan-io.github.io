@@ -1,0 +1,174 @@
+{
+  "settings": {
+    "name": "bassecan-io",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "favicon": "@PROJECT_PATH@/assets/images/basescan-favicon.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://bassecan-io.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://bassecan-io.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "akso4cr53l",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 3,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "BaseScan - Official Base Blockchain Explorer",
+        "meta_descr": "BaseScan is a blockchain explorer for the Base network. how to track transactions, check wallet addres, explore tokens, and verify smart contracts.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://basescan.org/\"><img src=\"@PROJECT_PATH@/assets/images/basescan-p1.png\" alt=\"Basescan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vECSANvXOC",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://basescan.org/\"><img src=\"@PROJECT_PATH@/assets/images/basescan-p2.png\" alt=\"Basescan\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vECSB1lLep",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-1"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b><a href=\"https://basescan.org/\" class=\"text-primary\">BaseScan </a>- Official Base Blockchain Explorer</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://basescan.org/\" class=\"text-primary\">BaseScan</a>: A Complete Guide to Exploring the Base Blockchain</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>Introduction :&gt;<br></b>As blockchain technology continues to evolve, transparency, accessibility, and security have become essential elements of the decentralized ecosystem. Blockchain explorers play an important role in making public blockchain data easier to understand and verify. One such platform is BaseScan, a blockchain explorer designed specifically for the Base network.\n<br>\n<br><a href=\"https://basescan.org/\" class=\"text-primary\">BaseScan </a>provides users with a convenient way to explore transactions, monitor wallet activity, examine smart contracts, track token transfers, and access other on-chain information. Whether you are a cryptocurrency enthusiast, blockchain developer, investor, or researcher, BaseScan offers valuable insights into activities taking place across the Base ecosystem.\n<br>\n<br>In this article, we explore what BaseScan is, how it works, its major features, benefits, and why it is an important tool for the Base blockchain community.\n<br>\n<br><b>What Is BaseScan?\n<br></b><a href=\"https://basescan.org/\" class=\"text-primary\">BaseScan </a>is a blockchain explorer for the Base network, developed and operated by the Etherscan team. It functions as a search engine for blockchain information, allowing users to access publicly available data recorded on the Base blockchain.\n<br>\n<br>Similar to how Etherscan provides visibility into Ethereum transactions, BaseScan makes Base network activity searchable and accessible through a user-friendly interface.\n<br>\n<br><b>Users can search for:\n<br>1.&nbsp; </b>&nbsp;Wallet addresses and account balances.<br><b>2.</b>&nbsp; Transaction hashes and transaction statuses.\n<br><b>3.</b>&nbsp; Blocks and blockchain activity.\n<br><b>4.&nbsp;</b> Smart contract addresses and verified source code.\n<br><b>5.&nbsp;</b> ERC-20 token transfers and balances.\n<br><b>6.&nbsp;</b> NFT transactions and ownership information.\n<br><b>7.</b>&nbsp; Gas fees and network activity.\n<br>One of BaseScan's main purposes is to improve blockchain transparency by making on-chain information accessible to everyone.\n<br><b>Official website:</b> <a href=\"https://basescan.org/\" class=\"text-primary\">https://basescan.org/</a>\n<br>\n<br>Understanding the Base Blockchain\n<br>To understand BaseScan, it is important to understand the network it supports.\n<br>\n<br>Base is an Ethereum Layer 2 blockchain developed by Coinbase and built using the OP Stack. It is designed to provide a more scalable and cost-efficient environment for decentralized applications while benefiting from Ethereum's security infrastructure.\n<br>\n<br>The Base ecosystem supports a growing range of blockchain applications, including decentralized finance (DeFi), NFTs, gaming, digital payments, and Web3 services.\n<br>\n<br>BaseScan helps users explore this ecosystem by providing access to the publicly recorded transactions and activities occurring on the network.\n<br>\n<br><b>Key Features of <a href=\"https://basescan.org/\" class=\"text-primary\">BaseScan</a>\n<br>1. Transaction Tracking :&gt;</b><br>One of the most useful features of BaseScan is transaction tracking.\n<br>Every transaction submitted to the Base network receives a unique transaction hash. Users can enter this hash into BaseScan's search bar to view the transaction details.\n<br><b>These details typically include:\n<br>&gt;</b> Transaction status.&nbsp; &nbsp; &nbsp; <b>&gt;</b> Sender and recipient addresses.&nbsp; &nbsp; <b>&gt;</b> Transferred value.\n<br><b>&gt;</b> Transaction fee.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>&gt;</b> Block number.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<b> &gt;</b> Transaction timestamp.\n<br><b>&gt; </b>Associated smart contract interactions.\n<br>This feature is particularly useful when users want to confirm whether a cryptocurrency transfer has been successfully processed.\n<br>\n<br><b>2. Wallet Address Exploration :&gt;<br></b><a href=\"https://basescan.org/\" class=\"text-primary\">BaseScan </a>allows users to investigate public wallet addresses without connecting a cryptocurrency wallet.\n<br>By entering a wallet address, users can view its available information, including:\n<br><b>&gt;</b> ETH balance.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<b> &gt;</b> Transaction history.&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<b>&gt;</b> Token holdings.\n<br><b>&gt;</b> Token transfer records.&nbsp; &nbsp; &nbsp; <b>&nbsp;&gt;</b> NFT-related activity.&nbsp; <b>&gt;</b> Interactions with smart contracts.\n<br>This makes BaseScan useful for monitoring blockchain activity and researching wallet behavior.\n<br>\n<br><b>3. Smart Contract Verification :&gt;<br></b>Smart contracts are essential components of decentralized applications. BaseScan provides tools that allow developers to publish and verify their smart contract source code.\n<br>Contract verification helps users compare published source code with the contract deployed on the blockchain.\n<br>This improves transparency and allows developers, researchers, and users to inspect how a contract works.\n<br><br>However, a verified smart contract is not automatically secure. Users should still evaluate its functionality and potential risks.\n<br>\n<br><b>4. Token Tracking :&gt;<br></b>BaseScan provides information about tokens operating on the Base network.\n<br>Users can explore token-related information such as:\n<br><b>:&gt;</b> Token contract addresses.&nbsp; &nbsp; &nbsp;<b>:&gt;</b>Token supply information.&nbsp; <b>:&gt;</b> Holder distributions.\n<br><b>:&gt;</b>&nbsp; Transfer history.&nbsp; &nbsp; &nbsp; &nbsp;<b>:&gt;</b> Individual wallet balances.&nbsp; &nbsp; &nbsp;<b>:&gt;</b> Token transaction activity.\n<br>These features help users research digital assets and understand how tokens move throughout the ecosystem.\n<br>\n<br><b>5. Gas Fee Monitoring :&gt;<br></b>Gas fees are transaction costs paid when interacting with blockchain networks.\n<br>\n<br>BaseScan includes a gas tracker that helps users examine network fee information and available fee estimates.\n<br>Monitoring gas fees can help users understand transaction costs and choose more suitable times to interact with decentralized applications.\n<br>\n<br><b>6. Developer Tools and API Access\n<br></b>BaseScan is also valuable for blockchain developers.\n<br>Its API infrastructure allows applications and services to retrieve indexed Base blockchain information, including balances, transactions, token transfers, smart contract details, and event logs.\n<br>\n<br>Developers can use this information to build:\n<br><b>1.</b>&nbsp; Cryptocurrency portfolio applications.\n<br><b>2.</b> Blockchain analytics dashboards.\n<br><b>3.</b> Transaction monitoring systems.\n<br><b>4.</b> DeFi applications.\n<br><b>5.</b> Accounting and reporting tools.\n<br><b>6.</b> Web3 data services.\n<br>The Etherscan API supports Base through its multi-chain API structure, using chain ID 8453 for Base Mainnet.\n<br>\n<br><b>How to Use BaseScan\n<br></b>Getting started with BaseScan is relatively straightforward. Users do not need to create an account simply to search publicly available blockchain information.\n<br>\n<br><b>Follow these steps:\n<br>Step 1: Visit the Website\n<br></b>Open <a href=\"https://basescan.org/\" class=\"text-primary\">https://basescan.org/</a> using your preferred web browser.\n<br><b>Step 2: Enter Your Search Information\n<br></b>Use the search bar to enter a wallet address, transaction hash, block number, token contract address, or smart contract address.\n<br><b>Step 3: Review the Results\n<br></b>BaseScan will display the relevant blockchain information associated with your search.\n<br><b>Step 4: Examine Transaction Details\n<br></b>If you are investigating a transaction, review its status, sender, recipient, transferred value, block information, and transaction fees.\n<br><b>Step 5: Explore Additional Information\n<br></b>You can continue exploring wallet histories, token transfers, smart contracts, and other related blockchain records.\n<br>\n<br><b>Benefits of Using BaseScan\n<br></b>BaseScan offers several advantages to individuals and businesses participating in the Base ecosystem.\n<br><b>1. Transparency:</b> It makes publicly recorded blockchain information accessible and searchable.\n<br><b>2. Ease of Use:</b> Its interface follows familiar Etherscan-style navigation, making it relatively easy for existing blockchain users to understand.\n<br><b>3. Transaction Verification:</b> Users can independently check transaction statuses and details.\n<br><b>4. Developer Support: </b>API access and smart contract tools help developers integrate blockchain information into their applications.\n<br><b>5. Wallet Monitoring: </b>Users can examine public wallet activity and token movements.\n<br><b>6. Research and Analysis:</b> Investors, researchers, and blockchain enthusiasts can explore on-chain activity to support their research.\n<br>\n<br><b>Is BaseScan Safe to Use?\n<br></b>BaseScan is a blockchain explorer designed to display publicly available information from the Base network.\n<br>Users can search wallet addresses and transaction hashes without connecting their wallets. This means they can investigate blockchain activity without exposing their wallet credentials.\n<br>\n<br>Nevertheless, users should follow basic cryptocurrency security practices:\n<br><b>.</b>&nbsp; Never share your private keys or recovery phrase.\n<br><b>.&nbsp; </b>Avoid connecting your wallet to unfamiliar websites.\n<br><b>.&nbsp; </b>Verify token contract addresses before interacting with tokens.\n<br><b>.&nbsp; </b>Do not assume that verified smart contracts are completely safe.\n<br><b>.&nbsp; </b>Be cautious of fraudulent websites impersonating BaseScan.\n<br>It is also important to understand that BaseScan does not control blockchain transactions, hold users' funds, or provide a mechanism for reversing confirmed transactions.<br>\n<br><b>Why BaseScan Matters to the Future of Web3\n<br></b>As decentralized applications and blockchain-based financial services continue to expand, reliable access to blockchain information becomes increasingly important.\n<br>\n<br>BaseScan contributes to this development by making Base network activity easier to investigate and understand.\n<br>\n<br>For everyday users, it provides a simple way to verify transfers and explore wallet activity. For developers, it offers access to useful blockchain data and contract information. For researchers, it provides a searchable view of on-chain activity that can support ecosystem analysis.\n<br>\n<br>As the Base ecosystem develops, blockchain explorers such as BaseScan will remain important tools for transparency, accountability, and informed participation in Web3.\n<br>\n<br><b>Conclusion :&gt;&nbsp;<br></b><a href=\"https://basescan.org/\" class=\"text-primary\">BaseScan </a>is an important resource for anyone interested in exploring the Base blockchain. From tracking cryptocurrency transactions and monitoring wallet addresses to examining smart contracts and researching token activity, the platform provides a wide range of useful blockchain exploration tools.\n<br>\n<br>Its accessible interface, transaction transparency, and developer-focused capabilities make it valuable to both beginners and experienced blockchain participants.\n<br>\n<br>Whether you want to confirm a transaction, investigate a wallet, research a token, or develop a Web3 application, BaseScan offers a practical gateway to understanding activity on the Base network.\n<br>\n<br><b>Official resource:</b> <a href=\"https://basescan.org/\" class=\"text-primary\">https://basescan.org/</a></p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vECSBQ84p9",
+          "_anchor": "article07-2",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
